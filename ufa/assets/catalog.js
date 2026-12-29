@@ -1,25 +1,35 @@
 (() => {
   const search = document.querySelector('#search');
   const category = document.querySelector('#category');
+  const scope = document.querySelector('#scope');
+  const archive = document.querySelector('#archive');
+  const mainEntries = document.querySelector('#main-entries');
   const entries = [...document.querySelectorAll('.entry')];
   const count = document.querySelector('#count');
   const empty = document.querySelector('#empty');
   const notice = document.querySelector('#notice');
   const norm = s => s.toLocaleLowerCase('ru').replaceAll('ё', 'е').trim();
   function filter() {
-    const terms = norm(search.value).split(/\s+/).filter(Boolean);
+    const query = norm(search.value).replace(/\s*&\s*/g, ' & ');
+    const terms = query.includes('&') ? [query] : query.split(/\s+/).filter(Boolean);
+    const showArchive = scope.value === 'archive';
+    archive.hidden = !showArchive;
+    mainEntries.hidden = showArchive;
+    const inScope = entries.filter(entry => (entry.dataset.status === 'archive') === showArchive);
     let visible = 0;
     for (const entry of entries) {
-      const matches = terms.every(t => norm(entry.dataset.search).includes(t)) &&
+      const matches = (entry.dataset.status === 'archive') === showArchive &&
+        terms.every(t => norm(entry.dataset.search).replace(/\s*&\s*/g, ' & ').includes(t)) &&
         (!category.value || entry.dataset.category === category.value);
       entry.hidden = !matches;
       if (matches) visible++;
     }
-    count.textContent = `Показано ${visible} из ${entries.length}`;
+    count.textContent = `Показано ${visible} из ${inScope.length}`;
     empty.hidden = visible > 0;
   }
   search.addEventListener('input', filter);
   category.addEventListener('change', filter);
+  scope.addEventListener('change', filter);
   let timer;
   async function copy(text) {
     if (navigator.clipboard && window.isSecureContext) {

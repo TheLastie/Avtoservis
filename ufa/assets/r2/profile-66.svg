@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520"><defs>
+<linearGradient id="steel" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".38" stop-color="#dce2f4"/><stop offset=".57" stop-color="#606da0"/><stop offset=".7" stop-color="#fff"/><stop offset="1" stop-color="#364263"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#606da0" stroke-opacity=".15"/></pattern></defs>
+<rect width="800" height="520" fill="#f4f4fb"/><rect width="800" height="520" fill="url(#grid)"/><circle cx="400" cy="260" r="200" fill="#dce2f4"/><g transform="translate(400 255) rotate(-35)">
+<g fill="none" stroke="#364263" stroke-width="21">
+<ellipse cx="-46" cy="111" rx="33" ry="43"/><ellipse cx="46" cy="111" rx="33" ry="43"/></g>
+<g fill="none" stroke="url(#steel)" stroke-width="13">
+<ellipse cx="-46" cy="111" rx="33" ry="43"/><ellipse cx="46" cy="111" rx="33" ry="43"/></g>
+<g fill="url(#steel)" stroke="#364263" stroke-width="2">
+<path d="M-25 79 Q-17 56 1 4 L-24-54 Q-38-92-31-156 Q-11-132 5-74 L17-5 Q4 44-32 89Z"/>
+<path d="M25 79 Q17 56-1 4 L24-54 Q38-92 31-156 Q11-132-5-74 L-17-5 Q-4 44 32 89Z"/>
+<circle r="12"/><circle r="6" fill="#364263"/><path d="M-4 2l8-4" stroke="white" stroke-width="2"/>
+</g><path d="M-66 132q-15 12-29 3" fill="none" stroke="#364263" stroke-width="7" stroke-linecap="round"/></g></svg>
