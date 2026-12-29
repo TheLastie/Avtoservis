@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520"><defs>
+<linearGradient id="steel" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".38" stop-color="#d7eced"/><stop offset=".57" stop-color="#007587"/><stop offset=".7" stop-color="#fff"/><stop offset="1" stop-color="#183e47"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#007587" stroke-opacity=".15"/></pattern></defs>
+<rect width="800" height="520" fill="#f0f8f7"/><rect width="800" height="520" fill="url(#grid)"/><circle cx="400" cy="260" r="200" fill="#d7eced"/><g stroke="#183e47" stroke-width="4" fill="url(#steel)">
+<path d="M200 292q0-30 32-37l98-16q32-4 43 23l24 72-155 43z"/>
+<ellipse cx="260" cy="363" rx="25" ry="30"/><ellipse cx="355" cy="338" rx="23" ry="28"/>
+<path d="M312 250q-30-80 22-111t86 20l39 57" fill="none" stroke-width="13"/>
+<path d="M457 210l96 121 11-9-95-121z"/><path d="M540 335l58-19 36 16-58 21z"/>
+<path d="M230 267l77-13 22 17-78 16z"/></g></svg>
