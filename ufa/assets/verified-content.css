@@ -51,3 +51,7 @@
 @media(max-width:940px){.prices7 .items7,.prices7 .other7 ul{grid-template-columns:minmax(0,1fr)}.prices7 .items7 .p-line{min-height:50px;gap:8px}.prices7 .pr-tools span{font-size:12px}.prices7 .pr-tools{gap:8px}.prices7 .pr-tools input{padding:9px}.prices7 .pr-head{gap:10px}.prices7 .pr-head div{font-size:13px}}
 @media(max-width:480px){.prices7 .items7 .p-line b{max-width:130px;white-space:normal;text-align:right}.prices7 .pr-tools{flex-wrap:wrap}.prices7 .pr-tools input{flex:1;min-width:155px}}
 #prices.prices7 .pr-head #services{padding:0;margin:0;background:transparent}.tel .message7+.message7{margin-top:0}
+
+.rv6 .more10{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;font-size:15px;line-height:1.55;margin-top:24px}
+.more10 span{font-weight:650}.ref10{font-size:15px;line-height:1.55;margin:12px 0 16px}.ref10 p{margin:8px 0 0}.rv6 .more10 .source10,.ref10 .source10{font:inherit;color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.more10 .source10:hover,.ref10 .source10:hover{text-decoration-thickness:2px}.ref10 a{display:inline}
+@media(max-width:600px){.rv6 .more10{gap:7px 15px;font-size:14px}.more10 span{flex-basis:100%}.ref10{font-size:14px}}
